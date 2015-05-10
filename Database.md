@@ -4,5 +4,6 @@
 -Added tables User and Post
 
 
-### [Database v1_1](https://mega.co.nz/#!tcd32SDT!cpZg8xdDK3NGqzvWJ5DuMwBSk-nTTGY_wDeLNrqeXeg)
+### [Database v1_1](https://mega.co.nz/#!lYlD1YxD!scnMOPKak6Y-lL5Q4NA0Pgv8SjJp73L5h3cl-KcaIXw)
+-Added column duration to table User
 -Added table Thread
