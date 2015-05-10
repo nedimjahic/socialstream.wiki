@@ -4,5 +4,5 @@
 -Added tables User and Post
 
 
-### [Database v1_0](https://mega.co.nz/#!tcd32SDT!cpZg8xdDK3NGqzvWJ5DuMwBSk-nTTGY_wDeLNrqeXeg)
+### [Database v1_1](https://mega.co.nz/#!tcd32SDT!cpZg8xdDK3NGqzvWJ5DuMwBSk-nTTGY_wDeLNrqeXeg)
 -Added table Thread
