@@ -8,6 +8,6 @@
 #####Added column duration to table User
 #####Added table Thread
 
-### [Database v1_1](https://mega.co.nz/#!oRNBnSpD!iQFSIwoqjzL3FKs1ja4zjxfyaZ3po3AWHJvym0ngg6w)
+### [Database v1_2](https://mega.co.nz/#!oRNBnSpD!iQFSIwoqjzL3FKs1ja4zjxfyaZ3po3AWHJvym0ngg6w)
 #####Added column userId to table Post
 #####Added table Log to document errors
