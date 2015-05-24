@@ -13,4 +13,4 @@
 #####Added table Log to document errors
 
 ### [Database v1_3](https://mega.co.nz/#!lREDXCiD!oZLJ4SriexYDbg8S17rdU30DLYPc8ry8msIdsYdNG6E)
-#####Added tabke UserHashtag, database ready for expansion
+#####Added table UserHashtag, database ready for expansion
