@@ -11,3 +11,6 @@
 ### [Database v1_2](https://mega.co.nz/#!oRNBnSpD!iQFSIwoqjzL3FKs1ja4zjxfyaZ3po3AWHJvym0ngg6w)
 #####Added column userId to table Post
 #####Added table Log to document errors
+
+### [Database v1_3](https://mega.co.nz/#!lREDXCiD!oZLJ4SriexYDbg8S17rdU30DLYPc8ry8msIdsYdNG6E)
+#####Added tabke UserHashtag, database ready for expansion
